@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Galáxia do Nosso Amor ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="galaxy-love-app">
+        <div class="stars" id="stars"></div>
+
+        <header class="header">
+            <h1>✨ NOSSO AMOR ✨</h1>
+            <p class="subtitle">Um universo inteiro feito só pra você, minha princesa 💫</p>
+        </header>
+
+        <nav class="nav-menu">
+            <button class="nav-btn active" onclick="showSection('home')">🏠 Início</button>
+            <button class="nav-btn" onclick="showSection('letter')">💌 Carta de Amor</button>
+            <button class="nav-btn" onclick="showSection('quotes')">💬 Frases</button>
+            <button class="nav-btn" onclick="showSection('music')">🎵 Música</button>
+            <button class="nav-btn" onclick="showSection('gallery')">📸 Galeria</button>
+            <button class="nav-btn" onclick="showSection('timer')">⏳ Contador</button>
+        </nav>
+
+        <section id="home" class="section active">
+            <div class="galaxy-container">
+                <div class="galaxy-heart">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ff6b9d"/>
+                                <stop offset="50%" style="stop-color:#c084fc"/>
+                                <stop offset="100%" style="stop-color:#7c3aed"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M50 85 C50 85, 10 55, 10 30 C10 15, 25 5, 40 15 C45 18, 48 22, 50 25 C52 22, 55 18, 60 15 C75 5, 90 15, 90 30 C90 55, 50 85, 50 85Z" fill="url(#heartGrad)"/>
+                        <circle cx="30" cy="25" r="2" fill="white" opacity="0.6"/>
+                        <circle cx="70" cy="20" r="1.5" fill="white" opacity="0.4"/>
+                        <circle cx="50" cy="45" r="1" fill="white" opacity="0.5"/>
+                    </svg>
+                </div>
+                <p style="font-size:1.1rem; color:#e9d5ff; line-height:1.8; max-width:500px; margin:0 auto;">
+                    Oii minha princesinha, quero te desejar feliz aniversario, que Deus abençoes muito você minha princesa que você continue sendo
+                    essa pessoa maravilhosa que você é 💖💖
+                eu te amo muito viu meu amor, estou ansioso para ver você logo, fiz esse site para gravarmos nossos momentos juntos, espero
+                que seja momentos inesqueciveis, e esse site tenha muitas lembranças para vermos no futuro 💖 💖😁
+                </p>
+                <div class="galaxy-stats">
+                    <div class="stat-card">
+                        <span class="emoji">💓</span>
+                        <div class="label">Batimentos por</div>
+                        <div class="value" id="heartbeat">0</div>
+                        <div class="label">minuto</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="emoji">⭐</span>
+                        <div class="label">Estrelas na</div>
+                        <div class="value">∞</div>
+                        <div class="label">galáxia</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="emoji">🌙</span>
+                        <div class="label">Noites pensando</div>
+                        <div class="value">Todas</div>
+                        <div class="label">em você</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="emoji">🔥</span>
+                        <div class="label">Intensidade do</div>
+                        <div class="value">100%</div>
+                        <div class="label">amor</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="letter" class="section">
+            <div class="letter-container">
+                <div class="letter-content">
+                    <h2>💌 Para o amor da minha vida</h2>
+                    <p id="letter-text">
+                        Minha princesa,<br><br>
+                        Se eu pudesse, escreveria seu nome em todas as estrelas do céu para que o universo inteiro soubesse
+                        o quanto você é especial. Cada dia ao seu lado é uma nova página de uma história que eu nunca quero
+                        que termine.
+                    </p>
+                    <div class="letter-signature">Com todo meu amor, eternamente seu ❤️</div>
+                    <button class="letter-btn" onclick="nextLetter()">✨ Próxima Carta</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="quotes" class="section">
+            <div class="quotes-grid" id="quotes-grid"></div>
+        </section>
+
+        <section id="music" class="section">
+            <div class="music-player">
+                <div class="music-disc" id="disc">
+                    <div class="music-disc-inner"></div>
+                </div>
+                <div class="music-title" id="music-title">Perfect</div>
+                <div class="music-artist" id="music-artist">Ed Sheeran</div>
+                <div class="music-lyrics" id="music-lyrics">"Darling, you look perfect tonight..."</div>
+                <div class="music-controls">
+                    <button class="music-btn" onclick="prevSong()">⏮</button>
+                    <button class="music-btn" onclick="togglePlay()" id="play-btn">▶</button>
+                    <button class="music-btn" onclick="nextSong()">⏭</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section">
+            <div class="gallery-grid" id="gallery-grid"></div>
+        </section>
+
+        <section id="timer" class="section">
+            <div class="timer-container">
+                <h2 style="font-family:'Great Vibes',cursive; font-size:2.2rem; color:var(--pink);">
+                    ⏳ Nosso Amor em Tempo Real
+                </h2>
+                <p style="color:#c4b5fd; margin-top:10px;">Desde o dia em que nossos caminhos se cruzaram...</p>
+                <div class="timer-display">
+                    <div class="timer-box"><span class="num" id="days">0</span><div class="unit">Dias</div></div>
+                    <div class="timer-box"><span class="num" id="hours">0</span><div class="unit">Horas</div></div>
+                    <div class="timer-box"><span class="num" id="minutes">0</span><div class="unit">Minutos</div></div>
+                    <div class="timer-box"><span class="num" id="seconds">0</span><div class="unit">Segundos</div></div>
+                </div>
+                <p style="color:#e9d5ff; font-size:0.9rem;">Escolha a data do início do seu amor:</p>
+                <input type="date" class="timer-date-input" id="love-date" onchange="updateTimer()">
+            </div>
+        </section>
+
+        <footer class="footer">
+            Feito com <span class="heart-beat">❤️</span> especialmente para minha princesa<br>
+            © Galáxia do Nosso Amor — Para Sempre
+        </footer>
+
+        <div class="modal-overlay" id="modal" onclick="closeModal(event)">
+            <div class="modal-content">
+                <h3 id="modal-title">Título</h3>
+                <p id="modal-body">Conteúdo</p>
+                <button class="modal-close" onclick="closeModalDirect()">Fechar 💕</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
