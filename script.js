@@ -116,19 +116,19 @@ function updateSong() {
 // ====== GALERIA ======
 const galleryItems = [
     {
-        image: "img/foto1.jpg",
+        image: "foto1.jpg",
         caption: "Jogando robrox kkkk"
     },
     {
-        image: "img/foto2.jpg",
+        image: "foto2.jpg",
         caption: "<3"
     },
     {
-        image: "img/foto3.jpg",
+        image: "foto3.jpg",
         caption: "Coraline"
     },
     {
-        image: "img/foto4.jpg",
+        image: "foto4.jpg",
         caption: "Eu e você ❤️ (Espero que essa foto vire realidade ❤️)"
     }
 ];
